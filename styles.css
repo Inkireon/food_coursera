@@ -1,0 +1,102 @@
+/* Food, LLC - Assignment 3 Styles */
+/* NO inline styles are used in this project - all styles are in this external CSS file */
+
+body {
+  background-color: #f9f6f1;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #2c2c2c;
+}
+
+/* Navbar customization */
+.navbar-default {
+  background-color: #ffffff;
+  border-bottom: 2px solid #c8a96e;
+  border-radius: 0;
+}
+
+.navbar-default .navbar-brand {
+  color: #8b3a0f;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navbar-default .navbar-brand:hover {
+  color: #c8a96e;
+}
+
+.navbar-default .navbar-nav > li > a {
+  color: #4a4a4a;
+  font-size: 15px;
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+  color: #8b3a0f;
+}
+
+.navbar-default .navbar-toggle {
+  border-color: #8b3a0f;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #8b3a0f;
+}
+
+/* On mobile, the collapse menu takes full width */
+@media (max-width: 767px) {
+  .navbar-collapse {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .navbar-nav {
+    width: 100%;
+    margin: 0;
+  }
+
+  .navbar-nav > li {
+    text-align: center;
+  }
+
+  .navbar-nav > li > a {
+    font-size: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0e8d8;
+  }
+}
+
+/* Page Heading */
+h1 {
+  font-size: 42px;
+  color: #8b3a0f;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  border-bottom: 2px solid #c8a96e;
+  padding-bottom: 15px;
+}
+
+/* Menu Sections */
+.menu-section {
+  background-color: #ffffff;
+  border: 1px solid #e8d9c0;
+  border-left: 5px solid #c8a96e;
+  border-radius: 4px;
+  padding: 30px 35px;
+  margin-bottom: 30px;
+  min-height: 300px;
+}
+
+.menu-section h3 {
+  font-size: 26px;
+  color: #8b3a0f;
+  margin-top: 0;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.menu-section p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #3a3a3a;
+}
